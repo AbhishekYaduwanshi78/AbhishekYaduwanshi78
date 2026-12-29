@@ -51,3 +51,26 @@ These are functional issue reports, not claims of security vulnerabilities or bo
 - Exploring secure software engineering and cybersecurity
 
 **Interested in software engineering and cybersecurity opportunities.**
+
+
+---
+
+## Independent functional QA case study: Git commit message formatting
+
+**Component:** [Tinder / Commit-Message-Validation-Hook](https://github.com/Tinder/Commit-Message-Validation-Hook), a public standalone developer utility.
+
+**Revision tested:** [60f86db](https://github.com/Tinder/Commit-Message-Validation-Hook/commit/60f86db6f6ec4b7744067580cbb2a4cdbe7589cb) · December 29, 2026 · AI-assisted local QA
+
+**Observation:** An issue-prefixed commit subject can be treated as empty by the hook, even though stock Git accepts it. The utility filters lines beginning with the comment marker; this may be an intentional limitation of its formatting convention.
+
+| Local test | Result |
+| --- | --- |
+| Upstream test suite | 7/7 passed |
+| Standard Git commit with an issue-prefixed subject | Accepted |
+| Same subject with the hook enabled | Rejected as empty |
+| Issue-prefixed subject with a body | Rejected as empty |
+| Ordinary and bracketed-prefix control commits | Accepted |
+
+**Impact:** A valid local commit can be blocked under this formatting convention. This is a compatibility observation, not a demonstrated security vulnerability.
+
+**Status:** Reproduced in isolated local Git repositories. No Tinder user accounts, services or production APIs tested. Not submitted to upstream; maintainer acceptance and bounty eligibility are not claimed.
