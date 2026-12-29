@@ -1,27 +1,53 @@
 # Hi, I'm Abhishek 👋
 
-**B.Tech CSE student | Full-stack development | Cybersecurity enthusiast**
+**B.Tech CSE student · Full-stack developer · Cybersecurity enthusiast**
 
-I enjoy building practical web applications, learning secure software engineering, and improving software reliability through reproducible testing.
+I enjoy building practical web applications and improving software quality through reproducible testing, secure coding and documentation.
+
+[Featured projects](#featured-projects) · [Open-source work](#open-source-work) · [Tech stack](#tech-stack)
+
+---
 
 ## Featured projects
 
-| Project | What it demonstrates |
+### 🛒 [AapniDukan](https://github.com/AbhishekYaduwanshi78/AapniDukan)
+A full-stack e-commerce **demo** using Next.js, TypeScript, Node.js, PostgreSQL, Prisma and Docker.
+
+- Frontend shopping experience, REST API and database integration
+- Local build and regression-testing workflow
+- Open-source code with setup documentation
+
+### 🧪 [API Content-Type Validation Case Study](https://github.com/AbhishekYaduwanshi78/API-Content-Type-Validation-Case-Study)
+A local API quality-assurance case study covering input validation, remediation and **26 passing regression checks**.
+
+### ⚙️ [Next.js Title Template Reproduction](https://github.com/AbhishekYaduwanshi78/nextjs-title-template-reproduction)
+A minimal reproduction of a functional metadata-rendering issue, verified against Next.js 16.5.3 and 16.6.0-canary.38.
+
+---
+
+## Open-source work
+
+| Project | Public issue | Focus |
+| --- | --- | --- |
+| Shopify Remote DOM | [#752](https://github.com/Shopify/remote-dom/issues/752) | Web IDL compatibility; linked fix [PR #753](https://github.com/Shopify/remote-dom/pull/753) |
+| Kubernetes | [#145458](https://github.com/kubernetes/kubernetes/issues/145458) | CLI argument validation |
+
+These are functional issue reports, not claims of security vulnerabilities or bounty awards.
+
+## Tech stack
+
+| Area | Technologies |
 | --- | --- |
-| [AapniDukan](https://github.com/AbhishekYaduwanshi78/AapniDukan) | Full-stack e-commerce demo with Next.js, Node.js, TypeScript, PostgreSQL and Docker. |
-| [API Content-Type Validation](https://github.com/AbhishekYaduwanshi78/API-Content-Type-Validation-Case-Study) | Local API validation defect, remediation and regression tests. |
-| [Next.js Title Template Reproduction](https://github.com/AbhishekYaduwanshi78/nextjs-title-template-reproduction) | Minimal reproduction of a framework metadata rendering issue. |
+| Frontend | React · Next.js · TypeScript · JavaScript |
+| Backend | Node.js · REST APIs · Express |
+| Data | PostgreSQL · Prisma |
+| Development | Git · GitHub · Docker · VS Code |
+| Quality & security | Regression testing · Secure coding · Defensive security · Responsible disclosure |
 
-## Open-source issue reports
+## What I'm working toward
 
-- [Shopify Remote DOM #752](https://github.com/Shopify/remote-dom/issues/752) — functional Web IDL compatibility issue.
-- [Kubernetes #145458](https://github.com/kubernetes/kubernetes/issues/145458) — functional kubectl CLI argument-handling issue.
+- Building reliable, maintainable full-stack applications
+- Growing my open-source and software-testing experience
+- Exploring secure software engineering and cybersecurity
 
-## Technical interests
-
-- **Frontend:** React, Next.js, JavaScript, TypeScript
-- **Backend:** Node.js, REST APIs, PostgreSQL
-- **Engineering:** Git, Docker, debugging, regression testing
-- **Cybersecurity:** secure coding, defensive security, responsible disclosure
-
-I am interested in learning through open-source collaboration and software engineering opportunities.
+**Interested in software engineering and cybersecurity opportunities.**
