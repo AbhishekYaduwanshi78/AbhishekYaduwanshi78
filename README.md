@@ -74,3 +74,34 @@ These are functional issue reports, not claims of security vulnerabilities or bo
 **Impact:** A valid local commit can be blocked under this formatting convention. This is a compatibility observation, not a demonstrated security vulnerability.
 
 **Status:** Reproduced in isolated local Git repositories. No Tinder user accounts, services or production APIs tested. Not submitted to upstream; maintainer acceptance and bounty eligibility are not claimed.
+
+
+---
+
+## Independent functional QA case study: Docusaurus code block line numbering
+
+**Project:** [Meta Docusaurus](https://github.com/meta/docusaurus) · **Date:** December 31, 2026 · AI-assisted local QA
+
+**Finding:** A code block title containing the word `showLineNumbers` can unintentionally enable line numbering or override an explicitly requested starting number. A quoted title is descriptive text, not a line-numbering directive.
+
+**Minimal Markdown reproduction:**
+
+````markdown
+```js title="Using showLineNumbers in Markdown"
+const x = 1;
+const y = 2;
+```
+````
+
+- **Expected:** The title renders without line numbering.
+- **Actual:** Line numbering starts at 1. A separate `showLineNumbers=7` directive after the same title also incorrectly starts at 1.
+
+| Verification | Result |
+| --- | --- |
+| Stable v3.10.2 | 7 matched, 5 mismatched / 12 metadata cases |
+| Main ([bcf8972](https://github.com/meta/docusaurus/commit/bcf897286ce6c5a834f8735464f89c20532af552)) | 7 matched, 5 mismatched / 12 metadata cases |
+| Fresh v3.10.2 production build | Build succeeded; generated HTML confirmed numbering for the affected title and the wrong counter start |
+
+**Evidence:** [Affected source](https://github.com/meta/docusaurus/blob/bcf897286ce6c5a834f8735464f89c20532af552/packages/docusaurus-theme-common/src/utils/codeBlockUtils.tsx#L158) · [Official documentation](https://docusaurus.io/docs/markdown-features/code-blocks). Node.js 24.24.0 on Debian Linux; the full upstream test suite was not run.
+
+**Status:** Locally reproduced functional bug. GitHub upstream issue creation is restricted to prior contributors, so no upstream issue was submitted. Maintainer acceptance, security impact and bounty eligibility are not claimed.
