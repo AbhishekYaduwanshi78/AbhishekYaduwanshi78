@@ -105,3 +105,13 @@ const y = 2;
 **Evidence:** [Affected source](https://github.com/meta/docusaurus/blob/bcf897286ce6c5a834f8735464f89c20532af552/packages/docusaurus-theme-common/src/utils/codeBlockUtils.tsx#L158) · [Official documentation](https://docusaurus.io/docs/markdown-features/code-blocks). Node.js 24.24.0 on Debian Linux; the full upstream test suite was not run.
 
 **Status:** Locally reproduced functional bug. GitHub upstream issue creation is restricted to prior contributors, so no upstream issue was submitted. Maintainer acceptance, security impact and bounty eligibility are not claimed.
+
+
+## Additional open-source functional reports
+
+| Project | Public issue | Verified functional finding |
+| --- | --- | --- |
+| Google YAPF | [#1371](https://github.com/google/yapf/issues/1371) | Formatting directives ignored within consecutive comments; reproduced on release 0.43.0 and main (8 mismatches in 32 cases). |
+| Google Guava | [#9093](https://github.com/google/guava/issues/9093) | ImmutableRangeMap factory accepts empty ranges inconsistent with its documented map view; reproduced on 33.8.0-jre (6 mismatches in 12 cases). |
+
+AI-assisted local functional QA; both reports were submitted under my GitHub account and await maintainer review. These are not confirmed security vulnerabilities or bounty awards.
